@@ -21,6 +21,6 @@
 
 Start from "prehistoric" idyllic equality scene, then power laws kick in and monarchies/dynasties develop. Then add debt for the "raise of the bourgeois". Then add revolutions.
 
-## Conclusions
+## Conclusion
 
 Societies should observe the Gini index as an objective measure of tension in the society and take measures to keep it low.
