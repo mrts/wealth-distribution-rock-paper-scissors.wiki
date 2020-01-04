@@ -9,7 +9,7 @@
 * Wealth inequality is not a given, we have been able to manage it and it is L-shaped in modern Western Europe (but U-shaped in the U.S.) [7]
 * Debt as a way to keep Gini index down in the game, "keep players in the game".
     * Debt and the "raise of the bourgeois" (that is, most of us).
-    * However, debt creates wealth out of nothing - the wealth increases only in absolute values, the real value is still constant after adding pluses and minuses. Implications in real world - efficiency has to grow too.
+    * However, debt creates wealth out of nothing - the wealth increases only in absolute values, the real value is still constant after adding up pluses and minuses. Implications in real world - efficiency has to obviously grow too.
     * Dalio's [Economic Principles](https://economicprinciples.org/), take with a grain of salt.
 * Power laws appear in highly networked systems.
     * Pairwise interactions don't generate feedback effects, no phase transitions in gas.
