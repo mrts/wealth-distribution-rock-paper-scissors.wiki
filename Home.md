@@ -19,7 +19,7 @@
 
 ## Present as story
 
-Start from "prehistoric" scene, then power laws kick in and monarchies/dynasties develop. Then add debt for the "raise of the bourgeois". Then add revolutions.
+Start from "prehistoric" idyllic equality scene, then power laws kick in and monarchies/dynasties develop. Then add debt for the "raise of the bourgeois". Then add revolutions.
 
 ## Conclusions
 
