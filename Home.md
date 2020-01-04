@@ -17,6 +17,10 @@
     * Agriculture requires networking and transactions with resources, clay plates with "I owe you 1 sheep" in [1]. "Unit of work" required for producing resources and value, and money.
     * Perils of low networking in modern societies, famines in pre-19 century Ireland.
 
+## Present as story
+
+Start from "prehistoric" scene, then power laws kick in and monarchies/dynasties develop. Then add debt for the "raise of the bourgeois". Then add revolutions.
+
 ## Conclusions
 
 Societies should observe the Gini index as an objective measure of tension in the society and take measures to keep it low.
