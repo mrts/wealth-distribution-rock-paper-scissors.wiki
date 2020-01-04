@@ -1,0 +1,22 @@
+# Notes to self
+
+* The simplicity of the unequal distribution - due to basic probability. [1, chapter 3.3.1.1]
+* Tension → crack → collapse.
+    * Except we cannot allow war-type collapse with nuclear weapons nowadays.
+* *A storm forms in response to an extreme difference in air pressure* [2]. Tension from difference in air pressure creates storms, tension from difference of wealth and opportunity creates revolutions.
+    * Higher tension → worse collapse / stronger storm.
+    * Bak–Tang–Wiesenfeld sand-pile avalanches (visual metaphor during wealth redistribution).
+* Wealth inequality is not a given, we have been able to manage it and it is L-shaped in modern Western Europe (but U-shaped in the U.S.) [7]
+* Debt as a way to keep Gini index down in the game, "keep players in the game".
+    * Debt and the "raise of the bourgeois" (that is, most of us).
+    * However, debt creates wealth out of nothing - the wealth increases only in absolute values, the real value is still constant after adding pluses and minuses. Implications in real world - efficiency has to grow too.
+    * Dalio's [Economic Principles](https://economicprinciples.org/), take with a grain of salt.
+* Power laws appear in highly networked systems.
+    * Pairwise interactions don't generate feedback effects, no phase transitions in gas.
+    * In prehistoric societies the level of networking was low, hence no high inequality - little or no transactions between humans, no money, everybody has more or less the same amount of resources and depends on nature.
+    * Agriculture requires networking and transactions with resources, clay plates with "I owe you 1 sheep" in [1]. "Unit of work" required for producing resources and value, and money.
+    * Perils of low networking in modern societies, famines in pre-19 century Ireland.
+
+## Conclusions
+
+Societies should observe the Gini index as an objective measure of tension in the society and take measures to keep it low.
