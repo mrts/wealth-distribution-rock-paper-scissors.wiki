@@ -6,6 +6,7 @@
 * *A storm forms in response to an extreme difference in air pressure* [2]. Tension from difference in air pressure creates storms, tension from difference of wealth and opportunity creates revolutions.
     * Higher tension → worse collapse / stronger storm.
     * Bak–Tang–Wiesenfeld sand-pile avalanches (visual metaphor during wealth redistribution).
+* The rulers start losing mental and physical fitness (pharaohs, Habsburgs) due to being genuinely deluded that they are better than others by divine design and, like other great apes, start using various paraphernalia to perpetuate their power over others (crowns, staffs etc)  - although it is just the power law and statistics and maybe a slight advantage of their ancestors that is the foundation of their privilege.
 * Wealth inequality is not a given, we have been able to manage it and it is L-shaped in modern Western Europe (but U-shaped in the U.S.) [7]
 * Debt as a way to keep Gini index down in the game, "keep players in the game".
     * Debt and the "raise of the bourgeois" (that is, most of us).
