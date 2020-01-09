@@ -17,7 +17,7 @@
     * In prehistoric societies the level of networking was low, hence no high inequality - little or no transactions between humans, no money, everybody has more or less the same amount of resources and depends on nature.
     * Agriculture requires networking and transactions with resources, clay plates with "I owe you 1 sheep" in [1]. "Unit of work" required for producing resources and value, and money.
     * Perils of low networking in modern societies, famines in pre-19 century Ireland.
-* In real word the number of players is not fixed, as population increases, more and more players enter the game.
+* In real word the number of players is not fixed, as population increases, more and more players enter the game. There is also the mixed dynamic of exhausting limited resources of the planet versus continuous influx of energy from the Sun. 
 
 ## Present as story
 
