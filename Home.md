@@ -11,6 +11,7 @@
 * Debt as a way to keep Gini index down in the game, "keep players in the game".
     * Debt and the "raise of the bourgeois" (that is, most of us).
     * However, debt creates wealth out of nothing - the wealth increases only in absolute values, the real value is still constant after adding up pluses and minuses. Implications in real world - efficiency has to obviously grow too.
+    * However, the real world seems to be a [positive-sum game](https://www.britannica.com/topic/positive-sum-game) not a zero-sum game; from purely physics perspective the transactions happen in a closed system that [receives about 174 petawatts of incoming solar radiation](https://en.wikipedia.org/wiki/Solar_energy#Potential) at any moment.
     * Dalio's [Economic Principles](https://economicprinciples.org/), take with a grain of salt.
 * Power laws appear in highly networked systems.
     * Pairwise interactions don't generate feedback effects, no phase transitions in gas.
